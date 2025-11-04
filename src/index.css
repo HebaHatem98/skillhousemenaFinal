@@ -1,0 +1,136 @@
+@import "tailwindcss";
+@plugin './hero.js';
+
+@source '../node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}';
+@custom-variant dark (&:is(.dark *));
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+@theme {
+  --color-brand-primary: #0d2d49;
+  --color-brand-secondary: #7B2FF7;
+  --color-footer-text: #BBC4CC;
+  --color-heading: #222222;
+  --color-sub-heading: #454545;
+  --color-card-bg:#F5F6FA;
+  --color-green-overlay: #28C969;
+  --color-orange-overlay: #E56A12;
+}
+
+.active {
+    color: var(--color-brand-secondary)
+}
+
+.container-props {
+    width: 95%;
+    margin-inline: auto;
+    max-width: 1240px;
+}
+
+.hero-pt {
+    padding-top: 152px;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    /* Translate by the total width of all logos + gaps */
+    transform: translateX(-100%); 
+  }
+}
+
+.animate-marquee {
+  animation: marquee-scroll 10s linear infinite;
+}
+
+.recog {
+  background-image: url("assets/RecogImg.webp");
+}
+
+.impact-img {
+  background-image: url("assets/Impact.webp");
+}
+
+.aboutBgImg {
+  background-image: url("assets/AboutBg.webp");
+}
+
+.youthBgImg {
+  background-image: url("assets/YouthBg.png");
+}
+
+.corporateBgImg {
+  background-image: url("assets/CorporateBg.webp");
+}
+
+.contactUsBgImg {
+  background-image: url("assets/ContactBg.webp");
+}
+
+.luxury {
+  background-image: url("assets/luxury.webp");
+}
+
+.vision-bg {
+  background-image: url("assets/VisionBg.webp");
+}
+
+.bg-blue-vector {
+  background-image: url("assets/BlueVec.svg");
+}
+
+.bg-orange-vector {
+  background-image: url("assets/OrangeVec.svg");
+}
+
+.bg-green-vector {
+  background-image: url("assets/GreenVec.svg");
+}
+
+.about-footer-bg {
+  background-image: url("assets/AboutFooterBg.webp");
+}
+
+.youth-programs-card-bg-left {
+  background-image: url("assets/smallBg1.webp");
+  background-color: var(--color-brand-primary);
+}
+
+.youth-programs-card-bg-right {
+  background-image: url("assets/smallBg2.webp");
+  background-color: var(--color-brand-primary);
+}
+
+.contact-footer-bg {
+  background-image: url("assets/contactFormImg.webp");
+}
+
+@keyframes fadeInHeroHome {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        .section-hero-home {
+            animation: fadeInHeroHome 0.8s ease-in-out forwards;
+        }
+
+@keyframes fadeInHero {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        .section-hero {
+            animation: fadeInHero 0.5s ease-in-out forwards;
+        }
